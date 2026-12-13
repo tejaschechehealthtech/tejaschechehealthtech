@@ -50,7 +50,7 @@ The goal is to help researchers turn complex genomic data into clear, understand
 
 **Areas of exploration:** Bioinformatics, data visualisation, AI-assisted explanations and research workflows.
 
-### 04. AI-Powered Data Storytelling
+### 03. AI-Powered Data Storytelling
 
 A product project exploring how analysts can turn business data into interactive stories.
 
