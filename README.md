@@ -42,13 +42,7 @@ Some areas I'm exploring:
 - KPI trees, product metrics and retention.
 - Product case studies and portfolio development.
 
-### 02. Weekly Dose of PM — Peer Learning Member
-
-Part of the peer-learning initiative at NextLeap.
-
-Collaborating with aspiring product managers to share industry insights, discuss product concepts, learn from different professional backgrounds and connect practical experience with product research and case studies.
-
-### 03. GeneStory — Bioinformatics × AI
+### 02. GeneStory — Bioinformatics × AI
 
 A bioinformatics platform concept connecting gene-expression analysis, interactive visualisation and evidence-linked AI explanations.
 
